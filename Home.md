@@ -1,6 +1,8 @@
 #[自己的思考](项目自己的思考)
-##服务端：https://github.com/surfingRen/oceancode-web/wiki
-##app客户端：https://github.com/surfingRen/oceancode-app/wiki
+
+> 服务端：https://github.com/surfingRen/oceancode-web/wiki
+
+> app客户端：https://github.com/surfingRen/oceancode-app/wiki
 ***
 
 > 代码
